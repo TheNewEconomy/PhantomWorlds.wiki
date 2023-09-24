@@ -1,15 +1,18 @@
 # Maintainers
-* lokka30
+* creatorfromhell
 
 # Support Helpers
-* lokka30
+* creatorfromhell
 
 # Source Code
-* lokka30
+* creatorfromhell
 * [@madison-allen](https://github.com/madison-allen): solved #24 and #25
 
 # Documentation
 * [@ArtelGG](https://github.com/ArtelGG/): Commands section in the Wiki
 
 # Testers
+* creatorfromhell
+
+# Original Maintainer/Author
 * lokka30

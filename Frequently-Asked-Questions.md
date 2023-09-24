@@ -1,1 +1,1 @@
-When a question is frequently asked, I'll pop it in here with the answer. :)
+When a question is frequently asked, I'll pop it in here with the answer.

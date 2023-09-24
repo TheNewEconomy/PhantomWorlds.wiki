@@ -11,4 +11,4 @@
 ## Optional Extra Steps
 * If you wish to change any settings in the configuration files, go ahead. If you do make any changes, make sure you save your edits, then run `/pw reload` for the changes to take effect (or restart your server).
 * You may want to allocate the various permissions to your permission plugin's rank groups - I recommend [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/).
-  * See the [Commands and Permissions page](https://github.com/lokka30/PhantomWorlds/wiki/Commands-and-Permissions) for documentation concerning the assignment of these permissions.
+  * See the [Commands and Permissions page](https://github.com/TheNewEconomy/PhantomWorlds/wiki/Commands-and-Permissions) for documentation concerning the assignment of these permissions.
