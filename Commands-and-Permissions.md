@@ -1,5 +1,7 @@
 # Commands
 
+* `/phantomworlds backup <world>` - Backup a world.
+
 * `/phantomworlds compatibility` - Run a compatibility check for your server.
 
 * `/phantomworlds create <world> <environment> [options...]` - Start the process of creating a new world.
@@ -36,11 +38,25 @@
 
 * `/phantomworlds debug <method>` - Debug a method from PhantomWorlds (for assisting a developer find bugs).
 
+* `/phantomworlds delete <world>` - Delete a world.
+
+* `/phantomworlds import <world>` - Import a world.
+
 * `/phantomworlds info` - Learn more about PhantomWorlds.
 
 * `/phantomworlds list` - List all worlds currently being handled by PhantomWorlds.
 
+* `/phantomworlds load <world>` - Load an unloaded world
+
 * `/phantomworlds reload` - Reload configuration files and world files from PhantomWorlds.
+
+* `/phantomworlds set effects <world> [effects]` - Set the potion effects to be applied to players in this world.
+
+* `/phantomworlds set gamemode <world> <gamemode>` - Set the gamemode for this world.
+
+* `/phantomworlds set portal <world> <portal type> <world to>` - Set where the specified portal type takes players in this world.
+
+* `/phantomworlds set whitelist <world> <whitelist(true/false)>` - Set whether there is a whitelist for this world or not.
 
 * `/phantomworlds setspawn [x] [y] [z] [world] [yaw] [pitch]` - Set the spawn location for a world.
 
@@ -63,6 +79,16 @@ permissions:
       phantomworlds.knows-vanished-users: true
       phantomworlds.command.phantomworlds.*: true
 
+
+  phantomworlds.world.bypass.gamemode:
+    default: op
+    description: 'Used to bypass the gamemode setting for worlds.'
+
+
+  phantomworlds.world.bypass.effects:
+    default: op
+    description: 'Used to bypass the effects setting for worlds.'
+
   phantomworlds.knows-vanished-users:
     default: op
     description: 'Users with this permission will ignore the status of vanished players when using commands from PhantomWorlds, such as in tab-completion suggestions.'
@@ -72,19 +98,31 @@ permissions:
     description: 'Ability to run all /pw commands.'
     children:
       phantomworlds.command.phantomworlds: true
+      phantomworlds.command.phantomworlds.backup: true
       phantomworlds.command.phantomworlds.compatibility: true
       phantomworlds.command.phantomworlds.create: true
       phantomworlds.command.phantomworlds.debug: true
+      phantomworlds.command.phantomworlds.import: true
       phantomworlds.command.phantomworlds.info: true
       phantomworlds.command.phantomworlds.list: true
+      phantomworlds.command.phantomworlds.load: true
       phantomworlds.command.phantomworlds.setspawn: true
+      phantomworlds.command.phantomworlds.set.effects: true
+      phantomworlds.command.phantomworlds.set.gamemode: true
+      phantomworlds.command.phantomworlds.set.portal: true
+      phantomworlds.command.phantomworlds.set.whitelist: true
       phantomworlds.command.phantomworlds.teleport: true
+      phantomworlds.command.phantomworlds.spawn: true
       phantomworlds.command.phantomworlds.unload: true
       phantomworlds.command.phantomworlds.reload: true
 
   phantomworlds.command.phantomworlds:
     default: op
     description: 'Ability to run /pw'
+
+  phantomworlds.command.phantomworlds.backup:
+    default: op
+    description: 'Ability to run /pw backup'
 
   phantomworlds.command.phantomworlds.compatibility:
     default: op
@@ -98,6 +136,10 @@ permissions:
     default: op
     description: 'Ability to run /pw create'
 
+  phantomworlds.command.phantomworlds.import:
+    default: op
+    description: 'Ability to run /pw import'
+
   phantomworlds.command.phantomworlds.info:
     default: true
     description: 'Ability to run /pw info'
@@ -106,13 +148,37 @@ permissions:
     default: op
     description: 'Ability to run /pw list'
 
+  phantomworlds.command.phantomworlds.load:
+    default: op
+    description: 'Ability to run /pw load'
+
   phantomworlds.command.phantomworlds.setspawn:
     default: op
     description: 'Ability to run /pw setspawn'
 
+  phantomworlds.command.phantomworlds.set.effects:
+    default: op
+    description: 'Ability to run /pw set effects'
+
+  phantomworlds.command.phantomworlds.set.gamemode:
+    default: op
+    description: 'Ability to run /pw set gamemode'
+
+  phantomworlds.command.phantomworlds.set.portal:
+    default: op
+    description: 'Ability to run /pw set portal'
+
+  phantomworlds.command.phantomworlds.set.whitelist:
+    default: op
+    description: 'Ability to run /pw set whitelist'
+
   phantomworlds.command.phantomworlds.teleport:
     default: op
     description: 'Ability to run /pw teleport'
+
+  phantomworlds.command.phantomworlds.spawn:
+    default: op
+    description: 'Ability to run /pw spawn'
 
   phantomworlds.command.phantomworlds.unload:
     default: op
