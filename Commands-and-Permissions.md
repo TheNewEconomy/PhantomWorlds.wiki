@@ -62,7 +62,7 @@
 
 * `/phantomworlds spawn [player]` - Teleport yourself or another player to the spawn location for a world.
 
-* `/phantomworlds teleport <world>` - Teleport to a world.
+* `/phantomworlds teleport <world> [player]` - Teleport to a world.
 
 * `/phantomworlds unload <world>` - Unload a world from the server (does NOT delete world data).
 
