@@ -50,6 +50,8 @@
 
 * `/phantomworlds reload` - Reload configuration files and world files from PhantomWorlds.
 
+* `/phantomworlds set backup <world> <backup(true/false)>` - set if backups are enabled for a specific world.
+
 * `/phantomworlds set effects <world> [effects]` - Set the potion effects to be applied to players in this world.
 
 * `/phantomworlds set gamemode <world> <gamemode>` - Set the gamemode for this world.
@@ -107,6 +109,7 @@ permissions:
       phantomworlds.command.phantomworlds.list: true
       phantomworlds.command.phantomworlds.load: true
       phantomworlds.command.phantomworlds.setspawn: true
+      phantomworlds.command.phantomworlds.set.backup: true
       phantomworlds.command.phantomworlds.set.effects: true
       phantomworlds.command.phantomworlds.set.gamemode: true
       phantomworlds.command.phantomworlds.set.portal: true
@@ -156,6 +159,10 @@ permissions:
     default: op
     description: 'Ability to run /pw setspawn'
 
+  phantomworlds.command.phantomworlds.set.backup:
+    default: op
+    description: 'Ability to run /pw set backup'
+
   phantomworlds.command.phantomworlds.set.effects:
     default: op
     description: 'Ability to run /pw set effects'
@@ -173,8 +180,12 @@ permissions:
     description: 'Ability to run /pw set whitelist'
 
   phantomworlds.command.phantomworlds.teleport:
-    default: op
+    default: true
     description: 'Ability to run /pw teleport'
+
+  phantomworlds.command.phantomworlds.teleport.other:
+    default: op
+    description: 'Ability to run /pw teleport on other players'
 
   phantomworlds.command.phantomworlds.spawn:
     default: op
